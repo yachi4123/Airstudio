@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.55.0",
+    "cors": "^2.8.5",
+    "fs": "^0.0.1-security",
+    "uuid": "^11.1.0"
+  }
+}
